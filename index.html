@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Well Soon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Wishing You a Speedy Recovery</h1>
+    </header>
+
+    <section id="get-well">
+        <h2>Get Well Soon Ash!!!</h2>
+        <p>Sending you all the love and positive energy for a speedy recovery. You are in my thoughts!</p>
+        <img src="https://i.pinimg.com/originals/b9/bf/e9/b9bfe9aae2907c69388bf68c0a757f8c.gif" alt="Get Well Soon" />
+    </section>
+
+    <section id="progress-bar">
+        <h2>How good are you feeling right now?</h2>
+        <div id="progress-container">
+            <div id="progress-bar-fill"></div>
+        </div>
+        <p id="progress-text">0%</p>
+        <button onclick="updateProgress()">Increase</button>
+    </section>
+
+    
+
+
+    <script>
+
+const createHeart = () => {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.innerHTML = '💗';
+
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (3 + Math.random() * 2) + 's';
+      document.body.appendChild(heart);
+
+      // Remove after animation
+      setTimeout(() => {
+        heart.remove();
+      }, 5000);
+    };
+
+    // Create hearts every 400ms
+    setInterval(createHeart, 400);
+
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
